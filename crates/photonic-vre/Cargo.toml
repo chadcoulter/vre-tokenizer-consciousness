@@ -1,0 +1,31 @@
+[package]
+name = "photonic-vre"
+version = "1.0.0"
+edition = "2021"
+description = "VRE (Verification & Reasoning Engine) — Gematria tokenization and semantic analysis for quantum computing"
+readme = "README.md"
+license = "MIT"
+repository = "https://github.com/nousresearch/photonic-vre"
+authors = ["Chad Coulter <chad.coulter11@gmail.com>"]
+categories = ["science", "mathematics", "quantum-computing"]
+keywords = ["gematria", "tokenization", "quantum-computing", "semantic-analysis"]
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "1.0"
+lazy_static = "1.4"
+phf = { version = "0.11", features = ["macros"] }
+chrono = { version = "0.4", features = ["serde"] }
+reqwest = { version = "0.13", optional = true, default-features = false, features = ["blocking"] }
+blake2 = "0.10"
+unicode-normalization = "0.1"
+hex = "0.4"
+typenum = "1.17"
+
+[dev-dependencies]
+criterion = "0.5"
+
+[features]
+default = []
+mcp = ["reqwest"]

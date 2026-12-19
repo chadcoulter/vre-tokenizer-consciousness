@@ -1,0 +1,12 @@
+[workspace]
+resolver = "2"
+members = ["crates/photonic-compute", "crates/photonic-vre", "crates/photonic-qminsky", "modules"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[workspace.dependencies]
+num-complex = { version = "0.4", default-features = false }
+num-traits = { version = "0.2", default-features = false }

@@ -1,0 +1,22 @@
+[package]
+name = "photonic-compute"
+version = { workspace = true }
+edition = { workspace = true }
+license = { workspace = true }
+description = "Photonic Compute Core: P1-P4 pillars + verification (Rust port of photonic-compute)"
+
+[dependencies]
+num-complex = { workspace = true }
+num-traits = { workspace = true }
+nalgebra = "0.33"
+rand = "0.8"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "1.0"
+memmap2 = "0.9"
+tempfile = "3.8"
+sha2 = "0.10"
+lazy_static = "1.4"
+
+[dev-dependencies]
+approx = "0.5"

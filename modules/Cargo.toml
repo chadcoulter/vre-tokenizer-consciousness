@@ -1,0 +1,11 @@
+[package]
+name = "vre-tokenizer-consciousness"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[dependencies]
+photonic-vre = { path = "../crates/photonic-vre" }
+photonic-qminsky = { path = "../crates/photonic-qminsky" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

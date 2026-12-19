@@ -1,0 +1,37 @@
+[package]
+name = "photonic-qminsky"
+version = "0.1.0"
+edition = "2021"
+description = "Q-Minsky quantum primitives driven by VRE gematria tokens on photonic register machine"
+license = "MIT"
+repository = "https://github.com/chadcoulter/photonic-core"
+categories = ["quantum-computing", "scientific-computing"]
+keywords = ["qminsky", "vre", "photonic", "quantum", "gematria"]
+
+[features]
+default = []
+wasm = ["dep:wasm-bindgen", "dep:web-sys", "dep:js-sys", "dep:serde-wasm-bindgen", "dep:console_error_panic_hook"]
+
+[dependencies]
+photonic-compute = { path = "../photonic-compute" }
+photonic-vre = { path = "../photonic-vre" }
+nalgebra = "0.33"
+num-complex = "0.4"
+rand = { version = "0.8", features = ["std"] }
+rand_distr = "0.4"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "1.0"
+blake2 = "0.10"
+hex = "0.4"
+chrono = { version = "0.4", features = ["serde"] }
+
+# WASM dependencies
+wasm-bindgen = { version = "0.2", default-features = false, features = ["serde-serialize"], optional = true }
+web-sys = { version = "0.3", default-features = false, features = ["console", "Window", "Document", "HtmlCanvasElement", "CanvasRenderingContext2d"], optional = true }
+js-sys = { version = "0.3", default-features = false, optional = true }
+serde-wasm-bindgen = { version = "0.4", default-features = false, optional = true }
+console_error_panic_hook = { version = "0.1", optional = true }
+
+[dev-dependencies]
+tempfile = "3.0"
